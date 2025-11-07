@@ -1,0 +1,14 @@
+{% extends "blog/base.html" %}
+{% block title %}My Blog — Список постів{% endblock %}
+{% block content %}
+<h2>Пости</h2>
+{% for post in posts %}
+  <article>
+    <h3><a href="{% url 'blog:post_detail' post.id %}">{{ post.title }}</a></h3>
+    <p class="date">Published {{ post.publish }} by {{ post.author }}</p>
+    <p>{{ post.body|truncatewords:30|linebreaks }}</p>
+  </article>
+{% empty %}
+  <p>Постів поки немає.</p>
+{% endfor %}
+{% endblock %}

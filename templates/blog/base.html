@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}My Blog{% endblock %}</title>
+    <link href="{% static 'css/blog.css' %}" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1><a href="{% url 'blog:post_list' %}">My Blog</a></h1>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <aside>
+        <h3>Про автора</h3>
+        <p>Я — Козачок Костянтин Юрійович, студент Державного університету телекомунікацій.
+            Цікавлюсь програмуванням, веброзробкою та сучасними ІТ-технологіями.</p>
+    </aside>
+    <footer>
+        <p>Практична робота №5 — Django Blog</p>
+    </footer>
+</body>
+</html>
