@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; }
+header h1 a { text-decoration: none; color: inherit; }
+article { border-bottom: 1px solid #ddd; padding: 15px 0; }
+.date { color: #666; font-size: 0.9em; }
+aside { margin-top: 20px; background:#f9f9f9; padding:10px; border-radius:6px; }
