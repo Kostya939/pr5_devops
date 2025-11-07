@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="13ec562b-9892-4b1c-b419-91ee8f4e7e98" name="Changes" comment="add basic CSS for blog layout (static/css/blog.css)&quot;">
+      <change afterPath="$PROJECT_DIR$/.idea/devops_pr5.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="359i864Dv4mXABnr0OXfWf3UhPx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-PY-252.25557.178" />
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="13ec562b-9892-4b1c-b419-91ee8f4e7e98" name="Changes" comment="" />
+      <created>1762528525838</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762528525838</updated>
+      <workItem from="1762528526911" duration="184000" />
+      <workItem from="1762528810534" duration="884000" />
+    </task>
+    <task id="LOCAL-00001" summary="initialize Django project skeleton (manage.py, myblog/), add .gitignore and requirements.txt&quot;">
+      <option name="closed" value="true" />
+      <created>1762529024582</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529024582</updated>
+    </task>
+    <task id="LOCAL-00002" summary="create blog app and add to INSTALLED_APPS&quot;">
+      <option name="closed" value="true" />
+      <created>1762529086806</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529086806</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add Post model with status, publish timestamps and PublishedManager; add DB index&quot;">
+      <option name="closed" value="true" />
+      <created>1762529494258</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529494258</updated>
+    </task>
+    <task id="LOCAL-00004" summary="register Post with PostAdmin (list_display, filters, prepopulated_fields)&quot;">
+      <option name="closed" value="true" />
+      <created>1762529509982</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529509982</updated>
+    </task>
+    <task id="LOCAL-00005" summary="implement post_list and post_detail views using Post.published and get_object_or_404&quot;">
+      <option name="closed" value="true" />
+      <created>1762529522984</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529522984</updated>
+    </task>
+    <task id="LOCAL-00006" summary="add app-level blog.urls and include it in project urls.py&quot;">
+      <option name="closed" value="true" />
+      <created>1762529539721</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529539721</updated>
+    </task>
+    <task id="LOCAL-00007" summary="add base.html, post list and post detail templates&quot;">
+      <option name="closed" value="true" />
+      <created>1762529558363</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529558363</updated>
+    </task>
+    <task id="LOCAL-00008" summary="add basic CSS for blog layout (static/css/blog.css)&quot;">
+      <option name="closed" value="true" />
+      <created>1762529578109</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1762529578109</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initialize Django project skeleton (manage.py, myblog/), add .gitignore and requirements.txt&quot;" />
+    <MESSAGE value="create blog app and add to INSTALLED_APPS&quot;" />
+    <MESSAGE value="add Post model with status, publish timestamps and PublishedManager; add DB index&quot;" />
+    <MESSAGE value="register Post with PostAdmin (list_display, filters, prepopulated_fields)&quot;" />
+    <MESSAGE value="implement post_list and post_detail views using Post.published and get_object_or_404&quot;" />
+    <MESSAGE value="add app-level blog.urls and include it in project urls.py&quot;" />
+    <MESSAGE value="add base.html, post list and post detail templates&quot;" />
+    <MESSAGE value="add basic CSS for blog layout (static/css/blog.css)&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="add basic CSS for blog layout (static/css/blog.css)&quot;" />
+  </component>
+</project>
